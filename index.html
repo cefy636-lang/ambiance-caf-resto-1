@@ -120,6 +120,10 @@ h2{font:900 clamp(34px,6vw,76px)/1 var(--disp);margin:0 0 14px;letter-spacing:-.
 .order{display:grid;grid-template-columns:1fr 1fr;gap:40px;border:1px solid var(--line);border-radius:28px;padding:clamp(26px,5vw,60px);background:radial-gradient(circle at 85% 0,rgba(66,232,255,.14),transparent 55%),rgba(255,255,255,.02)}
 .order .sub{margin:0 0 28px}.order dl{margin:0;display:grid;gap:18px}.order dt{color:var(--cyan);font:600 13px var(--body)}.order dd{margin:2px 0 0;font-size:19px}
 footer{padding:40px clamp(18px,4vw,56px) clamp(40px,7vw,60px);color:var(--mute);font-size:13px;text-align:center;border-top:1px solid var(--line)}
+.exterior{padding-top:0}
+.exterior figure{margin:0;border-radius:28px;overflow:hidden;border:1px solid var(--line);background:#06060a;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.exterior img{display:block;width:100%;height:clamp(280px,48vw,660px);object-fit:cover;object-position:center}
+@media(max-width:860px){.exterior figure{border-radius:22px}.exterior img{height:clamp(240px,72vw,460px)}}
 @media(max-width:860px){.hero,.order{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.c1{left:0;transform:none}.c2{right:0;transform:none}.stage{margin-top:52px}.orbit{width:min(100%,470px,calc((100vw - 16px)/1.32))}.ring{width:132%}.order{gap:28px}.card{min-height:0;padding:30px 24px 28px}
 html.js .nav-toggle{display:inline-flex}
 #navlinks{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;padding:8px clamp(18px,4vw,56px) 14px;background:rgba(6,6,10,.97);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:0 24px 40px rgba(0,0,0,.45)}
@@ -208,6 +212,9 @@ html[lang="ar"] :lang(ar):not(.lang-btn){letter-spacing:normal}
   <dl><div><dt data-i18n="order.hours">Horaires</dt><dd data-i18n="order.hoursValue">Tous les jours, 12h à 00h</dd></div><div><dt data-i18n="order.address">Adresse</dt><dd data-i18n="order.addressValue">Ton adresse ici</dd></div><div><dt data-i18n="order.delivery">Livraison</dt><dd data-i18n="order.deliveryValue">Disponible dans toute la ville</dd></div></dl>
  </div>
 </section>
+<section class="exterior" aria-label="Salle du restaurant Ambiance Café Resto" data-i18n-aria="exterior.label">
+ <figure><img src="assets/dirha_fe_fond_%C3%A9cran_dirhoum_13bebc47_2K.jpg" alt="Salle du restaurant Ambiance Café Resto avec son comptoir de bar et son logo lumineux" width="2048" height="2048" loading="lazy" decoding="async" data-i18n-alt="exterior.alt"></figure>
+</section>
 </main>
 <footer><span lang="fr" dir="ltr">© 2026 Ambiance Café Resto.</span> <span data-i18n="footer.rights">Tous droits réservés.</span></footer>
 <script>
@@ -293,6 +300,8 @@ var root=document.documentElement,AR={
  'order.addressValue':'عنوانك هنا',
  'order.delivery':'التوصيل',
  'order.deliveryValue':'متوفّر في كامل المدينة',
+ 'exterior.label':'صالة مطعم Ambiance Café Resto',
+ 'exterior.alt':'صالة مطعم Ambiance Café Resto مع البار والشعار المضيء',
  'footer.rights':'جميع الحقوق محفوظة.'
 };
 var textEls=[],ariaEls=[],altEls=[];
