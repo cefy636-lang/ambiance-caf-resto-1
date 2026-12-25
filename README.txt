@@ -1,5 +1,5 @@
-SITE AMBIANCE CAFE RESTO - ARCHIVE DE DEMONSTRATION (P6)
-=========================================================
+SITE AMBIANCE CAFE RESTO - DEMONSTRATION P7 (FR / AR)
+=====================================================
 
 STATUT : DEMONSTRATION
 Ce site est une demonstration : le restaurant "Ambiance Cafe Resto" est fictif.
@@ -11,114 +11,119 @@ Ces indications figurent aussi dans un bandeau "Demonstration" en haut de la pag
 (egalement traduit en arabe).
 Ne pas publier ce site en l'etat comme site officiel d'un restaurant reel.
 
-ARCHIVE DE LIVRAISON
-- Ce dossier correspond a l'archive "ambiance-site-fr-ar.zip" (version de demonstration P6,
-  francais / arabe).
-- L'archive "ambiance-site-demo-final.zip" (version P5, francais uniquement) et l'ancienne
-  archive "ambiance-site.zip" (etat pre-P1) sont conservees intactes : ne pas les utiliser
-  pour cette version.
+VERSION P7
+- Vitrine francaise / arabe avec introduction animee, menu mobile, section photo de la salle
+  du restaurant avant le pied de page, video du burger avec repli, polices auto-hebergees.
+- Le site fonctionne sans JavaScript (la page reste en francais et les liens restent visibles).
+- Les informations commerciales restent des exemples de demonstration.
+
+CONTENU DU SITE
+- index.html : structure HTML, metadonnees (description, Open Graph, Twitter Card, JSON-LD
+  "Restaurant" statique) et politique de securite (CSP) en balise meta.
+- assets/styles.css : feuille de style unique extraite de l'ancien index.html.
+- assets/js/init.js : initialisation precoce (classe .js sur <html> avant le rendu).
+- assets/js/app.js : scripts du site (tilt et poussiere, traduction FR/AR, menu mobile,
+  piece 3D et introduction, lecture de la video) dans leur ordre d'origine.
+- favicon.ico, assets/favicon-32.png, assets/apple-touch-icon.png : icones.
+- assets/ : logo, video du burger (MP4 et WebM), image d'affiche et photo de la salle.
+- assets/fonts/ : polices Unbounded, Sora, Noto Kufi Arabic et Noto Sans Arabic, avec leurs
+  licences SIL Open Font License 1.1 (OFL-*.txt) et leur provenance (README.txt).
+- README.txt : la presente notice, publique sur le site.
+- Les copies d'origine des medias (assets-originaux/) restent hors livraison et ne doivent
+  jamais etre deployees.
 
 LANGUES (FRANCAIS / ARABE)
 - Le site s'ouvre toujours en francais (langue par defaut, dir="ltr").
-- Le selecteur "FR | AR" se trouve dans la partie superieure du site :
-  * sur ordinateur (ecran de plus de 860 px) : dans l'en-tete, a droite des liens
-    "Menu" et "Commander" (a gauche des liens en arabe, par symetrie) ;
-  * sur mobile et tablette (ecran de 860 px ou moins, avec JavaScript) : dans le panneau
-    qui s'ouvre avec le bouton "Menu", sous les deux liens.
-- Un clic sur "AR" traduit instantanement toute la page en arabe, sans rechargement,
-  et passe la page en lecture de droite a gauche (lang="ar", dir="rtl").
-- Un clic sur "FR" retablit le francais (lang="fr", dir="ltr").
-- Le choix n'est pas memorise : chaque nouveau chargement de la page repart en francais.
-- Sans JavaScript, le selecteur est masque et la page reste en francais.
-- Les noms propres (Ambiance, Ambiance Cafe Resto, Ambiance Classic, Double Plasma,
-  Noir Truffe) restent en caracteres latins ; le reste des textes est traduit.
-- Les metadonnees (description, Open Graph, Twitter Card, JSON-LD) restent en francais ;
-  seul le titre de l'onglet du navigateur est traduit dynamiquement en arabe.
+- Le selecteur "FR | AR" se trouve dans l'en-tete sur ordinateur et dans le panneau du menu
+  mobile (bouton "Menu") sur mobile et tablette.
+- Un clic sur "AR" traduit la page en arabe sans rechargement et passe en lecture de droite
+  a gauche (lang="ar", dir="rtl"). Un clic sur "FR" retablit le francais.
+- Le choix n'est pas memorise : chaque chargement repart en francais.
+- Sans JavaScript, le selecteur de langue est masque et la page reste en francais.
 
-COMMENT L'OUVRIR
-1. Clic droit sur le fichier "ambiance-site-fr-ar.zip" > "Extraire tout..." (ne l'ouvre pas depuis le ZIP).
-2. Ouvre le dossier extrait "ambiance-site".
-3. Double-clique sur "index.html". Il s'ouvre dans le navigateur (Chrome ou Edge, versions testees ;
-   Firefox et Safari n'ont pas ete testes). Aucun serveur ni installation n'est necessaire,
-   et Internet n'est pas necessaire.
-
-CONTENU DE L'ARCHIVE DE DEMONSTRATION
-- index.html : le site (HTML, CSS et JavaScript dans ce seul fichier), avec ses
-  metadonnees pour les moteurs de recherche et les partages (description, Open Graph,
-  Twitter Card, donnees structurees JSON-LD "Restaurant").
-- README.txt : la presente notice.
-- favicon.ico : la petite icone de l'onglet du navigateur (a la racine du dossier).
-- assets/ : les medias du site, en fichiers separes :
-  * logo-ambiance.webp : le logo (en-tete, intro et piece 3D).
-  * burger-dore.mp4 : la video du burger (compressee, sans piste audio).
-  * burger-dore.webm : la meme video au format WebM (repli pour les navigateurs
-    qui ne lisent pas le MP4). Le site ne la charge que si le MP4 n'est pas lisible.
-  * burger-dore-poster.webp : l'image affichee avant la lecture de la video.
-  * favicon-32.png, apple-touch-icon.png : icones du site (onglet, raccourci mobile).
-  * fonts/ : les polices du site, avec leurs licences et le detail de leur provenance
-    (README.txt dans le dossier fonts/) :
-    - Unbounded et Sora (polices latines, utilisees en francais et pour les noms propres) ;
-    - Noto Kufi Arabic et Noto Sans Arabic (polices arabes, utilisees uniquement
-      lorsque la page est affichee en arabe).
-  IMPORTANT : garde le dossier "assets" et le fichier "favicon.ico" a cote de
-  index.html (ne les separe pas et ne les renomme pas), sinon le logo, la video
-  ou les polices ne s'afficheront plus.
-- assets-originaux/ : copies d'origine de la video (avec audio) et du logo, conservees
-  dans le dossier de travail. Le site ne les utilise pas ; elles ne sont pas incluses
-  dans l'archive de demonstration "ambiance-site-fr-ar.zip".
-
-NAVIGATION SANS JAVASCRIPT
-- Avec JavaScript, le menu mobile s'ouvre avec le bouton "Menu" (Entree ou clic) et se ferme
-  avec Echap, un clic exterieur ou le choix d'un lien.
-- Sans JavaScript, le bouton mobile est masque et les liens "Menu" et "Commander" restent
-  visibles et utilisables dans l'en-tete. Le selecteur de langue, qui a besoin de
-  JavaScript, est alors masque (la page reste en francais).
-
-POLICES ET FONCTIONNEMENT HORS LIGNE (A SAVOIR)
-- Les polices Unbounded et Sora sont integrees au site (dossier assets/fonts/).
-  Elles ne sont pas telechargees depuis Internet.
-- Les textes arabes utilisent deux polices arabes integrees au meme dossier
-  (Noto Kufi Arabic pour les titres et libelles, Noto Sans Arabic pour le texte courant,
-  licence SIL Open Font License 1.1). Elles ne sont chargees que lorsque l'arabe est affiche.
-- Le site n'appelle aucune ressource externe : il s'affiche de la meme facon avec
-  ou sans Internet, et fonctionne aussi en ouvrant index.html directement (file://).
-- Licences : Unbounded, Sora, Noto Kufi Arabic et Noto Sans Arabic sont distribuees sous
-  licence SIL Open Font License 1.1 (fichiers de licence inclus dans assets/fonts/).
-  Elles peuvent etre utilisees gratuitement sur un site, y compris commercial, et etre
-  hebergees avec le site.
+PREVISUALISATION LOCALE
+- Le mode recommande est HTTP. L'ouverture directe par double-clic (file://) n'est pas
+  garantie par tous les navigateurs avec la CSP stricte (sans file:) : Chrome et Edge 159
+  l'acceptent encore, mais ce n'est pas un mode supporte.
+- Depuis la racine du depot :
+    node scripts/build.mjs
+    node scripts/stage-pages.mjs
+    node scripts/serve.mjs
+  puis ouvrir http://127.0.0.1:8787/ dans Chrome ou Edge.
+- scripts/serve.mjs sert pages-dist/ (ou dist/ a defaut) avec les en-tetes de securite,
+  sans exposer _headers ni les fichiers de developpement.
+- Pour tester le Worker Cloudflare en local (sans compte Cloudflare), lancer apres le build :
+    npx wrangler@4.177.0 dev --config wrangler.jsonc
+  puis verifier avec : node scripts/verify-local.mjs http://127.0.0.1:8787/
+  (le Worker local repond en HTTP ; la redirection 308 HTTP -> HTTPS ne s'applique
+  qu'aux hotes de production, elle est couverte par les tests unitaires).
 
 SECURITE
-- index.html contient une politique de securite (Content-Security-Policy) qui limite
-  les ressources chargees au dossier du site et bloque les ressources externes.
-- Si le site est un jour mis en ligne sur un hebergement, il est recommande de
-  definir aussi cette politique dans les en-tetes HTTP du serveur (voir ci-dessous),
-  car certains navigateurs ou hebergeurs peuvent ignorer la balise meta.
+- CSP stricte : default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:;
+  font-src 'self'; media-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none';
+  object-src 'none'. Aucun 'unsafe-inline', aucun 'unsafe-eval', aucun file:, aucune ressource
+  externe. La balise meta s'applique sur GitHub Pages et Cloudflare.
+- Cloudflare : l'en-tete HTTP Content-Security-Policy ajoute frame-ancestors 'none'. Le Worker
+  (src/worker.js) force HTTP -> HTTPS (redirection permanente 308), applique HSTS
+  (max-age=31536000, sans includeSubDomains ni preload pour workers.dev), X-Content-Type-Options:
+  nosniff, X-Frame-Options: DENY, Referrer-Policy, Permissions-Policy et
+  Cross-Origin-Opener-Policy. Le fichier cloudflare/_headers est copie dans dist/_headers
+  pour Cloudflare et n'est jamais publie sur GitHub Pages.
+- GitHub Pages : HSTS et redirection HTTP -> HTTPS sont fournis par GitHub. GitHub Pages ne
+  permet pas de definir d'en-tetes HTTP personnalises (pas de CSP HTTP, frame-ancestors,
+  X-Frame-Options, nosniff ni Permissions-Policy) ; la CSP meta reste active.
+- Aucun secret, aucune API Key, aucun token, aucun mot de passe dans le site, le depot ou les
+  fichiers deployes. Le site n'utilise aucun formulaire, cookie, stockage navigateur, appel
+  reseau, script tiers ni dependance externe.
+- Aucune administration ni authentification n'est presente ou prevue dans cette phase.
+  Ne jamais ajouter de page admin, de login ou de secret dans ce depot public ni sur GitHub
+  Pages : une future administration devra etre portee par un Worker dedie protege par
+  Cloudflare Access (MFA) ou par une authentification serveur complete.
+- Secrets futurs : uniquement via Cloudflare Worker Secrets (wrangler secret put NOM) ou le
+  secret d'environnement GitHub "production" nomme CF_API_TOKEN, configures par le proprietaire.
+  Ne jamais committer .env, .dev.vars, .wrangler/ ni un jeton.
 
-A COMPLETER QUAND LE SITE SERA EN LIGNE (adresse du site / domaine)
-- Dans index.html : ajouter <link rel="canonical" href="https://VOTRE-DOMAINE/">,
-  <meta property="og:url" ...>, <meta property="og:image" ...>,
-  <meta name="twitter:image" ...> et, dans le JSON-LD, "url" et "image".
-  (Non remplis volontairement : ils exigent l'adresse definitive du site.)
-- Ajouter a la racine un fichier robots.txt et un fichier sitemap.xml.
-- En-tete HTTP conseille : Content-Security-Policy: default-src 'none';
-  script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline';
-  img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self';
-  base-uri 'none'; form-action 'none'; object-src 'none'
+ARCHITECTURE DE DEPLOIEMENT
+- Depot public : https://github.com/cefy636-lang/ambiance-caf-resto-1 (branche main).
+- GitHub Pages : https://cefy636-lang.github.io/ambiance-caf-resto-1/
+- Cloudflare Worker existant : ambiance-caf-resto-1
+  https://ambiance-caf-resto-1.dzweb.workers.dev/ (nom, URL et compatibility_date conserves).
+- Le processus de build produit un dossier dist/ unique a partir d'une liste blanche explicite
+  (scripts/site-manifest.mjs). Sont exclus : assets-originaux/, archives ZIP, rapports,
+  sauvegardes, .env, .dev.vars, .wrangler/, node_modules/, dist/, build/.
+- GitHub Actions (.github/workflows/deploy.yml) construit et teste dist/, publie GitHub Pages
+  a partir de pages-dist/ (copie de dist/ sans _headers), deploie le Worker avec Wrangler,
+  puis verifie les SHA-256, les en-tetes, HTTPS, la surface exposee et la desactivation des
+  Version URLs. Le token Cloudflare est fourni par le secret d'environnement GitHub
+  "production" nomme CF_API_TOKEN ; il n'est jamais ecrit dans un fichier.
+- La publication GitHub Pages par workflow necessite que la source Pages du depot soit
+  configuree sur "GitHub Actions" par le proprietaire (reglage externe, non modifie par le code).
+- preview_urls = false dans wrangler.jsonc : les Version URLs publiques doivent etre desactivees
+  au deploiement. Observabilite conservee avec redact_query_string = true.
+- Tests et verification : node scripts/verify-dist.mjs, node scripts/security-check.mjs,
+  node --test tests/*.test.mjs, node scripts/verify-local.mjs (Worker local), puis
+  node scripts/verify-deploy.mjs apres deploiement.
+- Le Worker (src/worker.js) importe ses en-tetes depuis src/security-headers.js (module
+  partage avec les scripts de verification) ; il n'exporte que son handler par defaut.
+
+A COMPLETER / RECOMMANDATIONS (non appliquees sans validation)
+- Choisir l'origine canonique (par exemple le Worker sur un domaine personnalise) avant
+  d'ajouter <link rel="canonical">, og:url, og:image, twitter:image et les champs url/image
+  du JSON-LD. Aucune URL canonique n'est imposee pour l'instant.
+- Ajouter robots.txt et sitemap.xml lorsque l'origine canonique sera validee. Un robots.txt
+  ou une URL non listee ne protege jamais une administration.
+- L'ancien depot public redondant cefy636-lang/ambiance-caf-resto- (version P6) n'est pas
+  supprime ni archive par ce changement : une decision explicite du proprietaire est requise.
+- Proteger la branche main (pull request, verifications, interdiction de force-push) et
+  limiter les droits de l'environnement GitHub "production" a la branche main.
 
 NOTES
 - Les informations commerciales affichees dans la page sont des EXEMPLES de demonstration
-  (bandeau "Demonstration" en haut de la page) :
-  * le numero de telephone (tel:+213000000000) ;
-  * l'adresse ("Ton adresse ici") ;
-  * les prix des burgers (1 200 DA, 1 600 DA, 1 800 DA) ;
-  * les horaires ("Tous les jours, 12h a 00h") et la livraison ("Disponible dans toute la ville").
-  Elles n'ont pas ete recopiees dans les metadonnees ni dans les donnees structurees
-  (JSON-LD) tant qu'elles ne sont pas confirmees.
-- En arabe, ces memes informations sont traduites telles quelles (prix en dinars algeriens
-  "djedj", telephone et adresse inchanges en tant que valeurs) : ce sont toujours des
-  exemples de demonstration, aucune information reelle n'a ete ajoutee.
-- Une fois les vraies informations connues, il faudra les remplacer dans la page (en francais
-  et en arabe), retirer ou adapter le bandeau "Demonstration", puis les ajouter dans le
-  JSON-LD (telephone, address, openingHoursSpecification, priceRange...), sans inventer.
-- L'intro avec le logo dure environ 3 secondes. Clique dessus pour la passer.
-- Pour modifier le site : ouvre index.html avec un editeur de texte (Bloc-notes, VS Code).
+  (bandeau "Demonstration" en haut de la page) : telephone, adresse, prix, horaires et
+  livraison. Elles n'ont pas ete recopiees dans les metadonnees ni dans le JSON-LD.
+- En arabe, ces memes informations sont traduites telles quelles (prix en dinars algeriens,
+  telephone et adresse inchanges en tant que valeurs) : ce sont toujours des exemples.
+- L'intro avec le logo dure environ 3 secondes ; un clic ou la touche Echap la passe.
+  Avec prefers-reduced-motion, l'intro et les animations sont desactivees.
+- Pour modifier le site : editer index.html, assets/styles.css et assets/js/*.js, puis
+  relancer le build et les tests avant toute publication.
